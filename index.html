@@ -153,7 +153,11 @@ button.ph:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
 @media(min-width:1000px){.certs button.ph.cert{width:118px;height:84px}}
 /* races */
 .races{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:8px}
-.races li{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:11px 14px;display:grid;gap:1px}
+.races li{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:9px 10px 9px 14px;display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center}
+.races .rtxt{display:grid;gap:1px;min-width:0}
+.gal.run{grid-template-columns:repeat(2,1fr);gap:8px;margin:0;align-content:start;align-self:start}
+.races button.ph.race{width:82px;height:62px;aspect-ratio:auto;border-radius:8px;flex:none}
+@media(max-width:430px){.races button.ph.race{width:74px;height:56px}}
 .races b{font:600 14.5px var(--h);letter-spacing:-.005em}
 .races small{color:var(--mute);font-size:12.5px}
 /* award */
@@ -549,20 +553,47 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-betw
         </div>
         <p>Long-distance runner. I volunteer at fitness events as a judge and station organizer, and I post training and race footage on TikTok (<a href="https://www.tiktok.com/@monzer_hisham" target="_blank" rel="noopener">@monzer_hisham</a>) and Instagram (<a href="https://www.instagram.com/monzer.hisham" target="_blank" rel="noopener">@monzer.hisham</a>).</p>
         <ul class="races">
-          <li><b>CFC 5K Run for Diabetes</b><small>Cairo Festival City &middot; 13 Nov 2026</small></li>
-          <li><b>Run For The Future of TVET</b><small>Nile City, Masr El Gedida &middot; 6 Nov 2026</small></li>
-          <li><b>Breast Cancer Run West!</b><small>Smart Village, Kerdasa &middot; 30 Oct 2026</small></li>
-          <li><b>Cairo: Cradle of Civilization Marathon</b><small>Cairo &middot; 7 Aug 2026</small></li>
-          <li><b>Fi Hob Zayed Marathon</b><small>Sheikh Zayed City &middot; 10 Jul 2026</small></li>
-          <li><b>India-Egypt BRICS Run</b><small>Cairo &middot; 12 Jun 2026</small></li>
-          <li><b>Earth Day Run!</b><small>HydeOut, New Cairo 1 &middot; 24 Apr 2026</small></li>
-          <li><b>Blue Run for Youth Employment!</b><small>BUE gate 6, El Shorouk &middot; 17 Apr 2026</small></li>
-          <li><b>30-day run challenge</b><small>163 km against a 150 km target</small></li>
+          <li>
+            <div class="rtxt"><b>CFC 5K Run for Diabetes</b><small>Cairo Festival City &middot; 13 Nov 2026</small></div>
+            <button class="ph race" type="button"><img loading="lazy" src="images/rt_cfc.jpg" alt="Monzer with his medal in front of the CFC 5K Run for Diabetes backdrop"></button>
+          </li>
+          <li>
+            <div class="rtxt"><b>Run For The Future of TVET</b><small>Nile City, Masr El Gedida &middot; 6 Nov 2026</small></div>
+            <button class="ph race" type="button"><img loading="lazy" src="images/rt_tvet.jpg" alt="Monzer in the Run For Kindness Egypt 23 shirt at the finish area by the Nile"></button>
+          </li>
+          <li>
+            <div class="rtxt"><b>Breast Cancer Run West!</b><small>Smart Village, Kerdasa &middot; 30 Oct 2026</small></div>
+            <button class="ph race" type="button"><img loading="lazy" src="images/rt_bcw.jpg" alt="Monzer running through the Breast Cancer Run West START arch"></button>
+          </li>
+          <li>
+            <div class="rtxt"><b>Cairo: Cradle of Civilization Marathon</b><small>Cairo &middot; 7 Aug 2026</small></div>
+            <button class="ph race" type="button"><img loading="lazy" src="images/rt_cairo.jpg" alt="Group photo in front of the Cairo marathon backdrop in Happy Runners shirts"></button>
+          </li>
+          <li>
+            <div class="rtxt"><b>Fi Hob Zayed Marathon</b><small>Sheikh Zayed City &middot; 10 Jul 2026</small></div>
+            <button class="ph race" type="button"><img loading="lazy" src="images/rt_zayed.jpg" alt="Monzer at the Fi Hob Zayed Marathon finish arch"></button>
+          </li>
+          <li>
+            <div class="rtxt"><b>India-Egypt BRICS Run</b><small>Cairo &middot; 12 Jun 2026</small></div>
+            <button class="ph race" type="button"><img loading="lazy" src="images/rt_brics.jpg" alt="Monzer with his medal inside the India Egypt BRICS Run photo frame"></button>
+          </li>
+          <li>
+            <div class="rtxt"><b>Earth Day Run!</b><small>HydeOut, New Cairo 1 &middot; 24 Apr 2026</small></div>
+            <button class="ph race" type="button"><img loading="lazy" src="images/rt_earth.jpg" alt="Monzer under the Earth Day Run finish arch"></button>
+          </li>
+          <li>
+            <div class="rtxt"><b>Blue Run for Youth Employment!</b><small>BUE gate 6, El Shorouk &middot; 17 Apr 2026</small></div>
+            <button class="ph race" type="button"><img loading="lazy" src="images/rt_blue.jpg" alt="Selfie under the Blue Run gate at BUE"></button>
+          </li>
+          <li>
+            <div class="rtxt"><b>30-day run challenge</b><small>163 km against a 150 km target</small></div>
+            <button class="ph race" type="button"><img loading="lazy" src="images/rt_ch30.jpg" alt="Strava screen showing day 30 of 30, 163 of 150 km, 5.01 km at 5:50 pace"></button>
+          </li>
         </ul>
       </div>
-      <figure class="shot rv" style="margin:0">
+      <div class="gal run rv">
         <button class="ph" type="button"><img loading="lazy" src="images/life.jpg" alt="Monzer with a running group after a morning run"></button>
-      </figure>
+      </div>
     </div>
   </div>
 </section>
@@ -576,7 +607,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-betw
       <a href="https://www.linkedin.com/in/monzer-hisham-601254260" target="_blank" rel="noopener">LinkedIn</a>
       <a href="https://www.tiktok.com/@monzer_hisham" target="_blank" rel="noopener">TikTok</a>
       <a href="https://www.instagram.com/monzer.hisham" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://wa.me/201114224028" target="_blank" rel="noopener">WhatsApp 01114224028</a>
+      <a href="https://wa.me/201114224028" target="_blank" rel="noopener">WhatsApp</a>
     </div>
     <p class="place">Giza, Egypt</p>
   </div>

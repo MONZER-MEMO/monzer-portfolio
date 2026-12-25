@@ -161,6 +161,10 @@ button.ph:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
 @media(max-width:430px){.races button.ph.race{width:74px;height:56px}}
 .races b{font:600 14.5px var(--h);letter-spacing:-.005em}
 .races small{color:var(--mute);font-size:12.5px}
+.races .rph{display:flex;gap:6px;align-items:center}
+.races button.ph.rc{width:82px;height:62px;aspect-ratio:auto;background:#fff;border:1px solid var(--line);border-radius:8px;flex:none;padding:0}
+.races button.ph.rc img{object-fit:contain}
+@media(max-width:430px){.races button.ph.rc{width:74px;height:56px}}
 /* award */
 .award{border:1px solid var(--line);background:var(--card);border-radius:var(--r);padding:22px;display:grid;gap:4px}
 .award .rank{font:700 clamp(30px,7vw,42px)/1 var(--h);color:var(--cyanink);letter-spacing:-.02em}
@@ -572,7 +576,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-betw
         <ul class="races">
           <li>
             <div class="rtxt"><b>Zayed Charity Run</b><small>Sheikh Zayed City &middot; 18 Dec 2026</small><small>11.48 km &middot; 56:14</small></div>
-            <button class="ph race" type="button"><img loading="lazy" src="images/rt_zayedrun.jpg" alt="Monzer in the Run for Kindness race shirt with bib 11818 at the Zayed Charity Run"></button>
+            <div class="rph">
+              <button class="ph race" type="button"><img loading="lazy" src="images/rt_zayedrun.jpg" alt="Monzer in the Run for Kindness race shirt with bib 11818 at the Zayed Charity Run"></button>
+              <button class="ph race rc" type="button"><img loading="lazy" src="images/rt_zayedrun-cert.jpg" alt="Official Zayed Charity Run Egypt 2026 result certificate for Monzer Hisham, bib 11818: chip time 00:56:08, 4:55 min/km, 1103rd of 7244 overall and 1016th of 4973 men"></button>
+            </div>
           </li>
           <li>
             <div class="rtxt"><b>The Unstoppable Run by Holcim</b><small>Cairo International Stadium &middot; 4 Dec 2026</small></div>
